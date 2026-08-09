@@ -148,14 +148,51 @@
                         <tr>
                             <td colspan = "2">Boa sorte na próxima!</td>
                         </tr>
-                </tfoot>
-
-
+                    </tfoot>
                 </table>
                 </h2>
             </section>
+            <!--Lista de respostas-->
+            <section>
+                <h2>Verifique suas respostas</h2>
+                <details>
+                    <summary>Clique aqui para ver as respostas do quiz</summary>
+                <ol>
+                    <li>HTML</li>
+                    <li>Domínio</li>
+                    <li>Ab23!kao8Anmd#</li>
+                    <li>1991</li>
+                    <li>JavaScript e Java</li>
+                    <li>Arquivo deve ter extensão .html</li>
+                    <li>type</li>
+                    <li>Java</li>
+                </ol>
+                </details>
+            </section>
+            <!--Formulário de feedback-->
+            <section>
+                <h2>Nos dê o seu feedback</h2>
+                <form>
+                    <fieldset>
+                        <legend>Informações de contato</legend>
+                        <label for = "nome">Nome:</label>
+                        <input type="text" id = "nome" name = "nome""><br>
+
+                        <label for = "email">Email:</label>
+                        <input type="email" id = "email" name = "email""><br>
+
+                        <label for = "comentarios">Comentários:</label><br>
+                        <textarea id = "comentarios" name = "comentarios" rows="4"cols="50" placeholder="Digite seus comentários aqui..."></textarea><br>
+                        <button onclick="alert('Feedback enviado com sucesso!')">Envie o feedback</button>
+                    </fieldset>
+                </form>
+            </section>
+            
         </main>
-        <footer></footer>
+        <footer>
+            <p>&copy; Quiz de programadores. Todos os direitos reservados.</p>
+            <P>Para conhecer mais sobre mim <a href = "sobremim.html" target="_blank">clique aqui</a>.</P>
+        </footer>
     </body>          
 
 
